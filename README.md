@@ -85,3 +85,5 @@ es recuperen les dades inicials.
 ## Autor
 
 Eric Guerrero
+
+[GitHub](https://github.com/eric-guerrero-it) · [Email](mailto:egm23f05@gmail.com)
