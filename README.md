@@ -86,4 +86,4 @@ es recuperen les dades inicials.
 
 Eric Guerrero
 
-[GitHub](https://github.com/eric-guerrero-it) · [Email](mailto:egm23f05@gmail.com)
+[GitHub](https://github.com/eric-guerrero-it) · [Email](mailto:egm23f05@gmail.com) · [LinkedIn](https://www.linkedin.com/in/eric-guerrero-matas)
