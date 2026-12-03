@@ -47,6 +47,8 @@ El panell visual es desa a `dashboard_titanic.png`.
 Les modificacions dels registres es mantenen en memòria
 sense alterar el CSV original.
 
+![Panell d'anàlisi del Titanic](dashboard_titanic.png)
+
 ## Autor
 
 Eric Guerrero
